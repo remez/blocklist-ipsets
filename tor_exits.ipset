@@ -9,12 +9,12 @@
 # Maintainer      : TorProject.org
 # Maintainer URL  : https://www.torproject.org/
 # List source URL : https://check.torproject.org/exit-addresses
-# Source File Date: Mon Nov 30 03:10:13 AM UTC 2026
+# Source File Date: Mon Nov 30 04:10:07 AM UTC 2026
 #
 # Category        : anonymizers
-# Version         : 1796008213
+# Version         : 1796011807
 #
-# This File Date  : Mon Nov 30 03:10:13 AM UTC 2026 
+# This File Date  : Mon Nov 30 04:10:07 AM UTC 2026 
 # Update Frequency: 5 mins
 # Aggregation     : none
 # Entries         : XXX unique IPs
@@ -403,7 +403,6 @@
 46.167.244.241
 46.232.251.191
 46.247.108.163
-50.114.180.153
 51.15.15.81
 51.15.16.14
 51.15.18.73
